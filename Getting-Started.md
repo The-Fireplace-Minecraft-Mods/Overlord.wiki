@@ -54,4 +54,4 @@ One final note - you can give it to them after they spawn, but you can leave equ
 [[/images/equipped_skeleton_creation.png]]
 
 ## After your skeleton has spawned
-So you've spawned your skeleton, but at first it seems a little small and clumsy. Keep giving it milk and it'll drink its fill until it is fully grown. Milk is also useful for them to have in combat - when they are wounded, they can drink milk to heal. The more fully grown they are, the quicker your skeletons will switch between weapons/equipment when fighting.
+So you've spawned your skeleton, but at first it seems a little small and clumsy. Keep giving it milk and it'll drink its fill until it is fully grown. Milk is also useful for them to have in combat - when they are wounded, they can drink milk to heal. The more they have grown, the quicker your skeletons will switch between weapons/equipment when fighting.
