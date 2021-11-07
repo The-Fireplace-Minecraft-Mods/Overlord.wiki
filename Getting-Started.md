@@ -43,7 +43,7 @@ Augments - the skeleton replaces its head with a block, taking on some of its at
 
 ### Player Skins
 
-Skeletons can have the skin of a player if they have skin. Requires 8 Dye of any color, and spawning from a Tombstone with the player's name.
+Skeletons can have the skin of a player if they have skin. Requires 8 Dye of any color, and spawning from a Tombstone with the player's name. The player skin will not be visible until they are fully grown.
 
 [[/images/player_skeleton_creation.png]]
 [[/images/tombstone_crafting.png]]
@@ -52,3 +52,6 @@ Skeletons can have the skin of a player if they have skin. Requires 8 Dye of any
 One final note - you can give it to them after they spawn, but you can leave equipment in the casket and they'll be wearing it when they spawn.
 
 [[/images/equipped_skeleton_creation.png]]
+
+## After your skeleton has spawned
+So you've spawned your skeleton, but at first it seems a little small and clumsy. Keep giving it milk and it'll drink its fill until it is fully grown. Milk is also useful for them to have in combat - when they are wounded, they can drink milk to heal. The more fully grown they are, the quicker your skeletons will switch between weapons/equipment when fighting.
