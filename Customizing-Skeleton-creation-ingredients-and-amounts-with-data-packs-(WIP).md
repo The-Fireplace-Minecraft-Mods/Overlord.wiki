@@ -88,23 +88,34 @@ There are four sections to the recipe, each of which corresponds to a different 
 
 Within each section, we have two parts - ingredients and byproducts. Ingredients are what are used to create the skeleton, and can be an item tag or a specific item. Byproducts are produced when that part of the skeleton is created, and can only be specific items.
 
-Parts of an ingredient:
+**Parts of an ingredient:**
+
 "type" - can either be "tag" or "item"
+
 "id" - the item or tag id
+
 "count" - the number needed to make that part of the skeleton
+
 "nbt" - if present, the nbt to check for the item. Must be an exact match. Can only be used with the "item" type.
 
-Parts of a byproduct:
+**Parts of a byproduct:**
+
 "id" - the item id
+
 "count" - the number produced
+
 "nbt" - if present, the nbt to add to the produced item.
 
 ### NBT Formats
 
 NBT can be formatted in two ways.
+
 One, it can be a compact string (like you would use with a command). This can look something like:
+
 `"nbt": "{Enchantments:[{id:smite,lvl:3},{id:sweeping,lvl:2},{id:unbreaking,lvl:3}]}"`
+
 Two, it can be in json format. This can look something like:
+
 ```
 "nbt": {
   "Enchantments": [
