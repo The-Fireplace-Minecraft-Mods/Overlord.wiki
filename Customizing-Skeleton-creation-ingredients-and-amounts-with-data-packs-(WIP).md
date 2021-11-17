@@ -27,60 +27,7 @@ If you want to have multiple possible combinations of items that result in a ske
 
 ### The default recipe
 
-The following is the default recipe included with Overlord. Feel free to copy it and make changes.
-
-```
-{
-  "priority": 0,
-  "essential": {
-    "ingredients": [
-      {
-        "type": "item",
-        "id": "minecraft:bone",
-        "count": 64
-      },
-      {
-        "type": "item",
-        "id": "minecraft:milk_bucket",
-        "count": 2
-      }
-    ],
-    "byproducts": [
-      {
-        "id": "minecraft:bucket",
-        "count": 2
-      }
-    ]
-  },
-  "muscles": {
-    "ingredients": [
-      {
-        "type": "tag",
-        "id": "overlord:muscle_meat",
-        "count": 32
-      }
-    ]
-  },
-  "skin": {
-    "ingredients": [
-      {
-        "type": "tag",
-        "id": "overlord:flesh",
-        "count": 32
-      }
-    ]
-  },
-  "player_colors": {
-    "ingredients": [
-      {
-        "type": "tag",
-        "id": "c:dyes",
-        "count": 8
-      }
-    ]
-  }
-}
-```
+[Here is the default recipe](https://github.com/The-Fireplace-Minecraft-Mods/Overlord/blob/1.17.1/src/main/resources/data/overlord/skeleton_recipes/standard.json) included with Overlord. Feel free to copy it and make changes.
 
 ### Parts of the recipe
 
