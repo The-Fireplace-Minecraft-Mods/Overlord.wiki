@@ -27,13 +27,13 @@ If you want to have multiple possible combinations of items that result in a ske
 
 ### The default recipe
 
-[Here is the default recipe](https://github.com/The-Fireplace-Minecraft-Mods/Overlord/blob/1.18.1/src/main/resources/data/overlord/skeleton_recipes/standard.json) included with Overlord. Feel free to copy it and make changes.
+[Here is the default recipe](https://github.com/The-Fireplace-Minecraft-Mods/Overlord/blob/1.18.2/src/main/resources/data/overlord/skeleton_recipes/standard.json) included with Overlord. Feel free to copy it and make changes.
 
 ### Parts of the recipe
 
 There are four sections to the recipe, each of which corresponds to a different aspect of the skeleton. The essential section is required for a skeleton to form, and creates the base skeleton. The skin section is used to add skin to the skeleton. The muscles section adds the muscles. And the player_colors section is used to give the skeleton a player skin, after the items from the skin section have been used.
 
-Within each section, we have two parts - ingredients and byproducts. Ingredients are what are used to create the skeleton, and can be an item tag or a specific item. Byproducts are produced when that part of the skeleton is created, and can only be specific items.
+Within each section, we have three parts - ingredient, byproducts, and health. Ingredients are what are used to create the skeleton, and can be an item tag or a specific item. Byproducts are produced when that part of the skeleton is created, and can only be specific items. Health is the amount of health the skeleton gains from including that part of the recipe.
 
 **Parts of an ingredient:**
 
