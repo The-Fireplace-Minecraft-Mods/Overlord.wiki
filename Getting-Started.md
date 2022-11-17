@@ -16,7 +16,7 @@ For the grave markers, use the following pattern, with 3 slabs and 2 fences. All
 
 Now that you have that, you'll need to add some ingredients to the casket for your skeleton. Once they're added, wait until about midnight (in-game time) and the skeleton will spawn. As mentioned, the grave needs to be visible to the sky for the skeleton to spawn, specifically the dirt and the grave marker.
 
-**The ingredients may be different if you are playing on a modpack!**
+**The ingredients may be different if you are playing on a modpack! Check in REI (Roughly Enough Items) if you're not sure.**
 
 The basic ingredients you'll need are 64 bones, and two buckets of milk (we have to make the bones strong somehow).
 
