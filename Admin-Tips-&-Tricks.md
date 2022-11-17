@@ -1,5 +1,7 @@
+A few tricks for Admins to use. Creative mode is required for the special item interactions to work.
+
 ## Copying a Skeleton
-Sneak+Right Click a skeleton while holding an Army Skeleton Spawn Egg to have the egg copy it.
+Sneak+Right Click a skeleton while holding an Army Skeleton Spawn Egg (Fabric only) to have the egg copy it.
 
 ## Instantly spawning skeletons
 To instantly spawn skeletons once, use `/time set 17500`
