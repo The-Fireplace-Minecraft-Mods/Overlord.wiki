@@ -27,7 +27,7 @@ If you want to have multiple possible combinations of items that result in a ske
 
 ### The default recipe
 
-[Here is the default recipe](https://github.com/The-Fireplace-Minecraft-Mods/Overlord/blob/1.18.2/src/main/resources/data/overlord/skeleton_recipes/standard.json) included with Overlord. Feel free to copy it and make changes.
+[Here is the default recipe](https://github.com/The-Fireplace-Minecraft-Mods/Overlord/blob/1.19.2/common/src/main/resources/data/overlord/skeleton_recipes/standard.json) included with Overlord. Feel free to copy it and make changes.
 
 ### Parts of the recipe
 
